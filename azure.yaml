@@ -1,0 +1,8 @@
+name: sttutil
+metadata:
+  template: sttutil@0.1.0
+services:
+  web:
+    project: .
+    language: ts
+    host: staticwebapp
